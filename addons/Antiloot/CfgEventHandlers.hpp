@@ -16,7 +16,7 @@ class Extended_PostInit_EventHandlers {
     };
 };
 
-class Extended_FiredBIS_Eventhandlers {
+class Extended_FiredBIS_EventHandlers {
     class CAManBase {
         ADDON = QUOTE(call FUNC(handleFired));
     };
