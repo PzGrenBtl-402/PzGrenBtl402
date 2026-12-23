@@ -107,6 +107,8 @@ class CfgVehicles {
                     };
                 };
 
+                discreteDistanceInitIndex = 7; // Set initial gun zeroing to 800 m
+
                 gunnerOpticsModel = "\A3\weapons_f\reticle\optics_empty";
                 turretInfoType = QGVAR(RscOpticsGunner);
 

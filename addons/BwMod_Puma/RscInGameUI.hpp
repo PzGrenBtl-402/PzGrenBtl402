@@ -46,6 +46,8 @@ class RscInGameUI {
 
     // Remove date, turret eleveation, and green light (cannon on/off) from optics
     class GVAR(RscOpticsGunner): BWA3_RscOptics_Puma_gunner {
+        onLoad = QUOTE(_this call FUNC(initDisplay));
+
         class BWA3_ScriptedDisplayControlsGroup: BWA3_ScriptedDisplayControlsGroup {
             class controls: controls {
                 class SelectedWeapon: SelectedWeapon {};

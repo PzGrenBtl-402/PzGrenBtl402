@@ -1,4 +1,6 @@
+PREP(drawDisplayPumaGunner);
 PREP(incomingMissile);
+PREP(initDisplay);
 PREP(initMapActions);
 PREP(initRearmActions);
 PREP(onDrawRadar);
