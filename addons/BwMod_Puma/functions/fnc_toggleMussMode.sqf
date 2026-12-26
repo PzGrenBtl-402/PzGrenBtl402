@@ -25,7 +25,7 @@ private _commander = commander _vehicle;
 TRACE_4("Toggle MUSS",_player,_vehicle,_gunner,_commander);
 if (
     isNull _vehicle ||
-    {_player isNotEqualTo _gunner && {_player isNotEqualTo _commander}} ||
+    {_player isNotEqualTo _gunner && _player isNotEqualTo _commander} ||
     {!(_vehicle isKindOf "BWA3_Puma_Base")}
 ) exitWith {false};
 

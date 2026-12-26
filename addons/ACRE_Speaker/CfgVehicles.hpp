@@ -3,7 +3,7 @@ class CfgVehicles {
     class CAManBase: Man {
         class ACE_SelfActions {
             class ACRE_Interact {
-                insertChildren = QUOTE(_this call FUNC(radioListChildrenActions));
+                insertChildren = QUOTE(call FUNC(radioListChildrenActions));
             };
         };
     };

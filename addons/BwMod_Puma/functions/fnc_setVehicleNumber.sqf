@@ -19,7 +19,7 @@
 
 params [["_vehicle", objNull, [objNull]], ["_number", "", [""]]];
 
-if (!isServer || {is3DEN} || {isNull _vehicle} || {_number isEqualTo ""}) exitWith {};
+if (!isServer || is3DEN || isNull _vehicle || _number isEqualTo "") exitWith {};
 
 private _texture = format [QPATHTOF(data\numbers\%1.paa), toLower _number];
 

@@ -23,5 +23,4 @@ private _mags = _mortar magazinesTurret _turret;
 
 if (_mags isEqualTo []) exitWith {};
 
-_mag = _mags select 0;
-[_mortar, [_mag, _turret]] remoteExecCall ["removeMagazinesTurret"];
+[_mortar, [_mags select 0, _turret]] remoteExecCall ["removeMagazinesTurret"];
