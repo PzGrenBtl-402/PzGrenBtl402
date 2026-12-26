@@ -28,8 +28,8 @@ if (ACE_Modifier == 0) then {
         if (_currentStep isEqualTo MAX_STEP) exitWith {};
 
         _currentStep = _currentStep + 1;
-        if (GVAR(ladder) animationPhase (format["extract_%1", _currentStep]) isEqualTo 0) then {
-            GVAR(ladder) animate [format["extract_%1", _currentStep], 1];
+        if (GVAR(ladder) animationPhase (format ["extract_%1", _currentStep]) isEqualTo 0) then {
+            GVAR(ladder) animate [format ["extract_%1", _currentStep], 1];
             GVAR(currentStep) = _currentStep;
         };
     };
@@ -37,8 +37,8 @@ if (ACE_Modifier == 0) then {
         private _currentStep = GVAR(currentStep);
         if (_currentStep isEqualTo MIN_ALLOWED_STEP) exitWith {};
 
-        if (GVAR(ladder) animationPhase (format["extract_%1", _currentStep]) isEqualTo 1) then {
-            GVAR(ladder) animate [format["extract_%1", _currentStep], 0];
+        if (GVAR(ladder) animationPhase (format ["extract_%1", _currentStep]) isEqualTo 1) then {
+            GVAR(ladder) animate [format ["extract_%1", _currentStep], 0];
             GVAR(currentStep) = _currentStep - 1;
         };
     };

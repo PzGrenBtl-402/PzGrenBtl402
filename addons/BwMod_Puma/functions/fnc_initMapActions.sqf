@@ -22,8 +22,8 @@ if (isNil "mts_map_fnc_getPlaceMapOnVehicleAction" || !hasInterface) exitWith {}
 
 // On the ramp
 private _action = [
-    [0.0131836,-3.86426,1.56863],
-    [[1,-0.00291926,0.000209961],[-0.00286234,-0.990424,-0.138032]],
+    [0.0131836, -3.86426, 1.56863],
+    [[1, -0.00291926, 0.000209961], [-0.00286234, -0.990424, -0.138032]],
     {
         params ["_vehicle"];
         _vehicle getVariable ["PzGrenBtl402_showMapAction", true]

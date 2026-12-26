@@ -38,7 +38,7 @@ class CfgVehicles
             {
                 displayName = ECSTRING(ACRE,BV);
                 shortName = ECSTRING(ACRE,BVShort);
-                allowedPositions[] = {"driver", "gunner", "commander", {"turret", {0,1}}};
+                allowedPositions[] = {"driver", "gunner", "commander", {"turret", {0, 1}}};
                 disabledPositions[] = {};
                 limitedPositions[] = {{"cargo", "all"}, {"ffv", "all"}, {"turret", {1}}};
                 numLimitedPositions = 6;

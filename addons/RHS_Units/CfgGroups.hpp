@@ -18,7 +18,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_2000";
@@ -26,7 +26,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_2000";
@@ -34,7 +34,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_2000";
@@ -42,7 +42,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_2000";
@@ -50,7 +50,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_2000";
@@ -58,7 +58,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_2000";
@@ -75,7 +75,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_2000";
@@ -83,7 +83,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_2000";
@@ -91,7 +91,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_MG_2000";
@@ -99,7 +99,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_MG2_2000";
@@ -107,7 +107,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_2000";
@@ -115,7 +115,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_2000";
@@ -132,7 +132,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_2000";
@@ -140,7 +140,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_2000";
@@ -148,7 +148,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_2000";
@@ -156,7 +156,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_2000";
@@ -164,7 +164,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_2000";
@@ -172,7 +172,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_2000";
@@ -180,7 +180,7 @@ class CfgGroups
 
                     class Unit6
                     {
-                        position[] = {11,0,0};
+                        position[] = {11, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_2000";
@@ -197,7 +197,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_2000";
@@ -205,7 +205,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_2000";
@@ -213,7 +213,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_MG_2000";
@@ -221,7 +221,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_MG2_2000";
@@ -229,7 +229,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_2000";
@@ -237,7 +237,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_2000";
@@ -259,7 +259,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_94";
@@ -267,7 +267,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_94";
@@ -275,7 +275,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_94";
@@ -283,7 +283,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_94";
@@ -291,7 +291,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_94";
@@ -299,7 +299,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_94";
@@ -316,7 +316,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_94";
@@ -324,7 +324,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_94";
@@ -332,7 +332,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_94";
@@ -340,7 +340,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_94";
@@ -357,7 +357,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_94";
@@ -365,7 +365,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_94";
@@ -373,7 +373,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_94";
@@ -381,7 +381,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_94";
@@ -389,7 +389,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_94";
@@ -397,7 +397,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_94";
@@ -405,7 +405,7 @@ class CfgGroups
 
                     class Unit6
                     {
-                        position[] = {11,0,0};
+                        position[] = {11, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_94";
@@ -422,7 +422,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_94";
@@ -430,7 +430,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_94";
@@ -438,7 +438,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_94";
@@ -446,7 +446,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_94";
@@ -468,7 +468,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_86";
@@ -476,7 +476,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_86";
@@ -484,7 +484,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_86";
@@ -492,7 +492,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_86";
@@ -500,7 +500,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_86";
@@ -508,7 +508,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_86";
@@ -525,7 +525,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_86";
@@ -533,7 +533,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_86";
@@ -541,7 +541,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_86";
@@ -549,7 +549,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_86";
@@ -566,7 +566,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_86";
@@ -574,7 +574,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_86";
@@ -582,7 +582,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_86";
@@ -590,7 +590,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_86";
@@ -598,7 +598,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_86";
@@ -606,7 +606,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_86";
@@ -614,7 +614,7 @@ class CfgGroups
 
                     class Unit6
                     {
-                        position[] = {11,0,0};
+                        position[] = {11, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_86";
@@ -631,7 +631,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_86";
@@ -639,7 +639,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_86";
@@ -647,7 +647,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_86";
@@ -655,7 +655,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_86";
@@ -677,7 +677,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_83";
@@ -685,7 +685,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_83";
@@ -693,7 +693,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_83";
@@ -701,7 +701,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_83";
@@ -709,7 +709,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_83";
@@ -717,7 +717,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_83";
@@ -734,7 +734,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_83";
@@ -742,7 +742,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_83";
@@ -750,7 +750,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_83";
@@ -758,7 +758,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_83";
@@ -775,7 +775,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_83";
@@ -783,7 +783,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_83";
@@ -791,7 +791,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_83";
@@ -799,7 +799,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_83";
@@ -807,7 +807,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_83";
@@ -815,7 +815,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_83";
@@ -823,7 +823,7 @@ class CfgGroups
 
                     class Unit6
                     {
-                        position[] = {11,0,0};
+                        position[] = {11, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_83";
@@ -840,7 +840,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_83";
@@ -848,7 +848,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_83";
@@ -856,7 +856,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_83";
@@ -864,7 +864,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_83";
@@ -886,7 +886,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_81";
@@ -894,7 +894,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_81";
@@ -902,7 +902,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_81";
@@ -910,7 +910,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_81";
@@ -918,7 +918,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_81";
@@ -926,7 +926,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_81";
@@ -943,7 +943,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_81";
@@ -951,7 +951,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_81";
@@ -959,7 +959,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_81";
@@ -967,7 +967,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_81";
@@ -984,7 +984,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_81";
@@ -992,7 +992,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "CORPORAL";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Efreitor_81";
@@ -1000,7 +1000,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_AutoRifleman_81";
@@ -1008,7 +1008,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier_81";
@@ -1016,7 +1016,7 @@ class CfgGroups
 
                     class Unit4
                     {
-                        position[] = {7,0,0};
+                        position[] = {7, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Grenadier2_81";
@@ -1024,7 +1024,7 @@ class CfgGroups
 
                     class Unit5
                     {
-                        position[] = {9,0,0};
+                        position[] = {9, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Rifleman_81";
@@ -1032,7 +1032,7 @@ class CfgGroups
 
                     class Unit6
                     {
-                        position[] = {11,0,0};
+                        position[] = {11, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_81";
@@ -1049,7 +1049,7 @@ class CfgGroups
 
                     class Unit0
                     {
-                        position[] = {0,5,0};
+                        position[] = {0, 5, 0};
                         rank = "LIEUTENANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Officer_81";
@@ -1057,7 +1057,7 @@ class CfgGroups
 
                     class Unit1
                     {
-                        position[] = {-5,0,0};
+                        position[] = {-5, 0, 0};
                         rank = "SERGEANT";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Sergeant_81";
@@ -1065,7 +1065,7 @@ class CfgGroups
 
                     class Unit2
                     {
-                        position[] = {3,0,0};
+                        position[] = {3, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_SVD_81";
@@ -1073,7 +1073,7 @@ class CfgGroups
 
                     class Unit3
                     {
-                        position[] = {5,0,0};
+                        position[] = {5, 0, 0};
                         rank = "PRIVATE";
                         side = 0;
                         vehicle = "PzGrenBtl_MSV_Medic_81";

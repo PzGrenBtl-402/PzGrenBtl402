@@ -8,7 +8,6 @@
 // Original 0.001 -> 2 / 2000
 #define SET_GLASS_HITPOINT_ARMOR(id) class Glass_##id##_hitpoint { armor = 2 / HOUSE_ARMOR; }
 
-
 #define SET_ARMOR_WITH_WINDOWS_01(BASE,CLS) \
 class CLS: BASE { \
     armor = HOUSE_ARMOR; \
@@ -6883,4 +6882,3 @@ class CLS: BASE { \
         SET_GLASS_HITPOINT_ARMOR(110); \
     }; \
 }
-

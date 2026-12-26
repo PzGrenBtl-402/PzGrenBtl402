@@ -73,7 +73,7 @@ if (isNull _compass) then {
 };
 
 // get vehicle, weapon and eye direction
-private _vehicleDir = - getDir _vehicle;
+private _vehicleDir = -getDir _vehicle;
 private _weapon = currentWeapon _vehicle;
 private _turretDir = 0;
 

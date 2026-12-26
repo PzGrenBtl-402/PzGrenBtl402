@@ -27,7 +27,6 @@ class Extended_InitPost_EventHandlers {
     };
 };
 
-
 class Extended_IncomingMissile_EventHandlers {
     class BWA3_Puma_base {
         class GVAR(muss) {

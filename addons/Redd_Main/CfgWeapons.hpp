@@ -97,7 +97,6 @@
         maxRangeProbab = 0.01; \
     }
 
-
 class Mode_SemiAuto;
 class Mode_FullAuto;
 

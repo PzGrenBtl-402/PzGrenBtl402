@@ -70,4 +70,3 @@ if !(_unit call ace_common_fnc_isSwimming) then {
     },
     ["isNotSwimming"]
 ] call ace_common_fnc_progressBar;
-

@@ -15,7 +15,6 @@ class CfgPatches {
     };
 };
 
-
 #include "CfgEditorSubcategories.hpp"
 #include "CfgVehicleClasses.hpp"
 #include "CfgVehicles.hpp"

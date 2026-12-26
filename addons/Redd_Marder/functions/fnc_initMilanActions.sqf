@@ -16,7 +16,6 @@
  *
  */
 
-
 params ["_veh"];
 
 if (!hasInterface) exitWith {};

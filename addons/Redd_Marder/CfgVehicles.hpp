@@ -164,7 +164,7 @@ class CfgVehicles
                 turretInfoType = QEGVAR(Redd_Main,RSC_Turret);
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment3";
+                gunnerCompartments = "Compartment3";
 
                 weapons[] = {
                     "Redd_Gesichert",
@@ -247,7 +247,7 @@ class CfgVehicles
 
                         disableSoundAttenuation = 0;
                         soundAttenuationTurret = "TankAttenuation";
-                        gunnerCompartments= "Compartment3";
+                        gunnerCompartments = "Compartment3";
 
                         weapons[] = {}; // Move SmokeLauncher to gunner
                         magazines[] = {};
@@ -314,7 +314,7 @@ class CfgVehicles
                         stabilizedInAxes = 0;
                         disableSoundAttenuation = 0;
                         soundAttenuationTurret = "TankAttenuation";
-                        gunnerCompartments= "Compartment2";
+                        gunnerCompartments = "Compartment2";
 
                         class Components
                         {
@@ -363,7 +363,7 @@ class CfgVehicles
                 turretInfoType = QEGVAR(Redd_Main,RSC_Milan);
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment4";
+                gunnerCompartments = "Compartment4";
 
                 class OpticsIn
                 {
@@ -421,7 +421,7 @@ class CfgVehicles
                 stabilizedInAxes = 0;
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment4";
+                gunnerCompartments = "Compartment4";
 
                 class Components
                 {

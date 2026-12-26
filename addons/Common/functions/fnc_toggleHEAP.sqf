@@ -45,5 +45,4 @@ true
 // weaponState [vehicle player, vehicle player unitTurret player]
 // ["BWA3_MK30","BWA3_MK30","player","BWA3_240Rnd_APFSDS_shells",212,0,0]
 
-
 // ["BWA3_MK30","BWA3_MK30","player","BWA3_160Rnd_ABM_shells",160,0,0]

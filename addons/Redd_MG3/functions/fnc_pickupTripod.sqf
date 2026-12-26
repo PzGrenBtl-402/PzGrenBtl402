@@ -21,7 +21,7 @@ params ["_tripod", "_player"];
 
 _player playAction "PutDown";
 
-[{((animationState player) select [25,7]) isEqualTo "putdown"}, {
+[{((animationState player) select [25, 7]) isEqualTo "putdown"}, {
     params ["_tripod", "_player"];
 
     deleteVehicle _tripod;

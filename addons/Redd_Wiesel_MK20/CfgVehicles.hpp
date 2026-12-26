@@ -130,7 +130,7 @@ class CfgVehicles
                 stabilizedInAxes = 0;
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment1";
+                gunnerCompartments = "Compartment1";
 
                 class Components
                 {
@@ -193,7 +193,7 @@ class CfgVehicles
                 stabilizedInAxes = 0;
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment3";
+                gunnerCompartments = "Compartment3";
 
                 class Components
                 {

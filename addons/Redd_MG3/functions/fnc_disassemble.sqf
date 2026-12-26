@@ -44,7 +44,7 @@ playSound "ACE_BarrelSwap";
 
         private _weaponHolders = nearestObjects [_player, ["WeaponHolder"], 2, true];
         if (_weaponHolders isEqualTo []) then {
-            private _weaponHolder = createVehicle ["GroundWeaponHolder", [0,0,0], [], 0, "CAN_COLLIDE"];
+            private _weaponHolder = createVehicle ["GroundWeaponHolder", [0, 0, 0], [], 0, "CAN_COLLIDE"];
             _weaponHolder setPosASL getPosASL _player;
             _weaponHolder addBackpackCargoGlobal ["rnt_mg3_static_tripod", 1];
         } else {

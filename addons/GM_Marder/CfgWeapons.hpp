@@ -24,7 +24,7 @@ class CfgWeapons
             autoReload = 1;
             magazineReloadTime = 0.1;
 
-            modes[]=
+            modes[] =
             {
                 "SemiAuto",
                 "Fullauto",
@@ -59,7 +59,7 @@ class CfgWeapons
             autoReload = 1;
             magazineReloadTime = 0.1;
 
-            modes[]=
+            modes[] =
             {
                 "SemiAuto",
                 "Fullauto",

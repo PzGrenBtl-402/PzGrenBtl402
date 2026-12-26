@@ -33,7 +33,7 @@ class CfgVehicles
             {
                 displayName = ECSTRING(ACRE,BV);
                 shortName = ECSTRING(ACRE,BVShort);
-                allowedPositions[] = {"driver", "gunner", {"turret", {0,3}}};
+                allowedPositions[] = {"driver", "gunner", {"turret", {0, 3}}};
                 disabledPositions[] = {};
                 limitedPositions[] = {"commander", {"turret", {1}}, {"cargo", "all"}, {"ffv", "all"}};
                 numLimitedPositions = 2;
@@ -57,7 +57,7 @@ class CfgVehicles
                 displayName = ECSTRING(ACRE,RackA);
                 shortName = ECSTRING(ACRE,RackAShort);
                 componentName = "ACRE_SEM90";
-                allowedPositions[] = {{"ffv", {0,2}}};
+                allowedPositions[] = {{"ffv", {0, 2}}};
                 disabledPositions[] = {};
                 defaultComponents[] = {};
                 mountedRadio = "ACRE_SEM70";
@@ -69,7 +69,7 @@ class CfgVehicles
                 displayName = ECSTRING(ACRE,RackB);
                 shortName = ECSTRING(ACRE,RackBShort);
                 componentName = "ACRE_SEM90";
-                allowedPositions[] = {{"ffv", {0,2}}};
+                allowedPositions[] = {{"ffv", {0, 2}}};
                 disabledPositions[] = {};
                 defaultComponents[] = {};
                 mountedRadio = "ACRE_SEM70";
@@ -85,7 +85,7 @@ class CfgVehicles
                 stabilizedInAxes = 0;
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment3";
+                gunnerCompartments = "Compartment3";
 
                 class Turrets: Turrets
                 {
@@ -94,7 +94,7 @@ class CfgVehicles
                         stabilizedInAxes = 0;
                         disableSoundAttenuation = 0;
                         soundAttenuationTurret = "TankAttenuation";
-                        gunnerCompartments= "Compartment2";
+                        gunnerCompartments = "Compartment2";
                     };
 
                     class fake_gunner_turret: commander_hatch
@@ -102,7 +102,7 @@ class CfgVehicles
                         stabilizedInAxes = 0;
                         disableSoundAttenuation = 0;
                         soundAttenuationTurret = "TankAttenuation";
-                        gunnerCompartments= "Compartment1";
+                        gunnerCompartments = "Compartment1";
                     };
                 };
             };
@@ -112,7 +112,7 @@ class CfgVehicles
                 stabilizedInAxes = 0;
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment3";
+                gunnerCompartments = "Compartment3";
             };
 
             class Fuchs_Milan_Turret: NewTurret
@@ -120,7 +120,7 @@ class CfgVehicles
                 stabilizedInAxes = 0;
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment3";
+                gunnerCompartments = "Compartment3";
             };
         };
     };

@@ -149,7 +149,7 @@ class CfgVehicles
                 turretInfoType = QEGVAR(Redd_Main,RSC_Milan);
                 disableSoundAttenuation = 0;
                 soundAttenuationTurret = "TankAttenuation";
-                gunnerCompartments= "Compartment3";
+                gunnerCompartments = "Compartment3";
                 magazines[] = {"Redd_TOW_Mag"};
 
                 class Components
@@ -208,7 +208,7 @@ class CfgVehicles
                         stabilizedInAxes = 0;
                         disableSoundAttenuation = 0;
                         soundAttenuationTurret = "TankAttenuation";
-                        gunnerCompartments= "Compartment2";
+                        gunnerCompartments = "Compartment2";
 
                         class Components
                         {

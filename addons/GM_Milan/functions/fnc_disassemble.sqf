@@ -21,7 +21,7 @@ params ["_milan"];
 private _player = call CBA_fnc_currentUnit;
 _player playAction "PutDown";
 
-[{((animationState (_this select 1)) select [25,7]) isEqualTo "putdown"}, {
+[{((animationState (_this select 1)) select [25, 7]) isEqualTo "putdown"}, {
     params ["_milan", "_player"];
 
     deleteVehicle _milan;

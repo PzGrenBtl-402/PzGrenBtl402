@@ -2,7 +2,6 @@
 
 #include "XEH_PREP.hpp"
 
-
 private _possibleObjects = QUOTE(getNumber (_x >> QQGVAR(canCut)) == 1) configClasses (configFile >> "CfgVehicles");
 private _possibleObjectsCache = createHashMap;
 

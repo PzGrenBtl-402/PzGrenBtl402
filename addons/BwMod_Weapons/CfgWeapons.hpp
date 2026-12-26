@@ -82,7 +82,7 @@ class CfgWeapons {
         class HE: autocannon_Base_F {
             MK30_PROPERITIES;
 
-            magazines[] = {"BWA3_160Rnd_HE_shells","BWA3_160Rnd_ABM_shells"};
+            magazines[] = {"BWA3_160Rnd_HE_shells", "BWA3_160Rnd_ABM_shells"};
         };
     };
 
