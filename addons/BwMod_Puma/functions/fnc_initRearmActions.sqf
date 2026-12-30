@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Initializes rearm MK actions.
  *
- *  Description:
- *      Initializes rearm MK actions.
+ * Arguments:
+ * 0: Vehicle (Puma) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Puma).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * _this call PzGrenBtl402_BwMod_Puma_fnc_initRearmActions
  *
- *  Example:
- *      _this call PzGrenBtl402_BwMod_Puma_fnc_initRearmActions
- *
+ * Public: No
  */
 
 #define HOLD_TIME 5

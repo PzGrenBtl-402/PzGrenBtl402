@@ -1,24 +1,24 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Rearms given vehicle with given magazine and ammo item in the inventory of the vehicle.
  *
- *  Description:
- *      Rearms given vehicle with given magazine and ammo item in the inventory of the vehicle.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Turret Path <ARRAY>
+ * 2: Magazine Classname <STRING>
+ * 3: List of ammo item classnames which can be used to rearm the given magazine. If multiple items
+ * are in the vehcile inventory, the first item in the array has priority/gets chosen <ARRAY>
+ * 4: Time in seconds it takes to rearm <NUMBER>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle.
- *      1: ARRAY - Turret Path.
- *      2: STRING - Magazine Classname.
- *      3: ARRAY - List of ammo item classnames which can be used to rearm the given magazine.
- *                 If multiple items are in the vehcile inventory, the first item in the array has priority/gets chosen.
- *      4: NUMBER - Time in seconds it takes to rearm.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [SPz_0, [0], "Redd_MK20_HE_Mag", "pzgrenbtl402_rearm_mk20_he_ammo", 10] call
+ * PzGrenBtl402_Rearm_fnc_rearm
  *
- *  Example:
- *      [SPz_0, [0], "Redd_MK20_HE_Mag", "pzgrenbtl402_rearm_mk20_he_ammo", 10] call PzGrenBtl402_Rearm_fnc_rearm
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]], ["_turretPath", [0], [[]]], ["_magazineClass", "", [""]], ["_compatibleAmmoItems", [], [[]]], ["_rearmingDuration", 15, [0]]];

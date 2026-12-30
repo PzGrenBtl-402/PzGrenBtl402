@@ -1,22 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Event called if a player changes turret (position in vehicle). Displays smoke ammo count for
+ * gunner and commander. Listens to "launchCM" key and fires smoke launcher if pressed.
  *
- *  Description:
- *      Event called if a player changes turret (position in vehicle).
- *      Displays smoke ammo count for gunner and commander.
- *      Listens to "launchCM" key and fires smoke launcher if pressed.
+ * Arguments:
+ * 0: Player <OBJECT>
+ * 1: Turret <ARRAY>
  *
- *  Parameter(s):
- *      0: OBJECT - Player.
- *      1: ARRAY - Turret.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [player, [0]] call PzGrenBtl402_SmokeLauncher_fnc_turretChanged
  *
- *  Example:
- *      [player, [0]] call PzGrenBtl402_SmokeLauncher_fnc_turretChanged
- *
+ * Public: No
  */
 
 params ["_player", "_turret"];

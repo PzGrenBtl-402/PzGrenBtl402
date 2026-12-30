@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Add action to Wolf for placing map onto the vehicle.
  *
- *  Description:
- *      Add action to Wolf for placing map onto the vehicle.
+ * Arguments:
+ * 0: Wolf <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Wolf.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_Redd_Wolf_fnc_initMapActions
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_Redd_Wolf_fnc_initMapActions
- *
+ * Public: No
  */
 
 params ["_veh"];

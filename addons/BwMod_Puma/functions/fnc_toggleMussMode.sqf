@@ -1,19 +1,15 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Handles the keybind to toggle the Multifunctional Self Protection System (MUSS) mode of the SPz Puma.
  *
- *  Description:
- *      Handles the keybind to toggle the Multifunctional Self Protection System (MUSS) mode of the SPz Puma.
+ * Return Value:
+ * Handled <BOOL>
  *
- *  Parameter(s):
- *      None.
+ * Example:
+ * [] call PzGrenBtl402_BwMod_Puma_fnc_toggleMussMode
  *
- *  Returns:
- *       BOOL - Handled.
- *
- *  Example:
- *      [] call PzGrenBtl402_BwMod_Puma_fnc_toggleMussMode
- *
+ * Public: No
  */
 
 private _player = call CBA_fnc_currentUnit;

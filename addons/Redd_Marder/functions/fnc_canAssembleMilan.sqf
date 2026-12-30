@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns true if MILAN can be assembled.
  *
- *  Description:
- *      Returns true if MILAN can be assembled.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player.
+ * Return Value:
+ * Can assemble MILAN <BOOL>
  *
- *  Returns:
- *      BOOL - Can assemble MILAN.
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canAssembleMilan
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canAssembleMilan
- *
+ * Public: No
  */
 
 params ["_veh", "_player"];

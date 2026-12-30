@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Unloads MILAN.
  *
- *  Description:
- *      Unloads MILAN.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [vehicle player] call PzGrenBtl402_Redd_Marder_fnc_unloadMilan
  *
- *  Example:
- *      [vehicle player] call PzGrenBtl402_Redd_Marder_fnc_unloadMilan
- *
+ * Public: No
  */
 
 params ["_veh"];

@@ -1,19 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Remove a Weapon/Magazine/Item from the blacklist so that it is no longer trapped.
+ * This function is local.
  *
- *  Description:
- *      Remove a Weapon/Magazine/Item from the blacklist so that it is no longer trapped. This function is local.
+ * Arguments:
+ * 0: The Weapon/Magazine/Item classname <STRING>
  *
- *  Parameter(s):
- *      0: STRING - The Weapon/Magazine/Item classname.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * ["HandGrenade"] call PzGrenBtl402_Antiloot_fnc_removeFromBlacklist
  *
- *  Example:
- *      ["HandGrenade"] call PzGrenBtl402_Antiloot_fnc_removeFromBlacklist
- *
+ * Public: Yes
  */
 
 params [["_class", "", [""]]];

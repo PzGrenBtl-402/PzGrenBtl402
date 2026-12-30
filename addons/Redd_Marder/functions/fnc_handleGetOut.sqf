@@ -1,22 +1,21 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Event triggered when someone gets out of the vehicle.
  *
- *  Description:
- *      Event triggered when someone gets out of the vehicle.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Role <STRING>
+ * 2: Unit <OBJECT>
+ * 3: Turret <ARRAY>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: STRING - Role
- *      2: OBJECT - Unit
- *      3: ARRAY - Turret
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Redd_Marder_fnc_handleGetOut
  *
- *  Example:
- *      _this call PzGrenBtl402_Redd_Marder_fnc_handleGetOut
- *
+ * Public: No
  */
 
 params ["_vehicle", "_role", "_unit", "_turret"];

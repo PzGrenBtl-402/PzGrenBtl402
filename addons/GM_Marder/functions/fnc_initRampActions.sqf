@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Initializes custom getin/getout actions.
  *
- *  Description:
- *      Initializes custom getin/getout actions.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * _this call PzGrenBtl402_GM_Marder_fnc_initRampActions
  *
- *  Example:
- *      _this call PzGrenBtl402_GM_Marder_fnc_initRampActions
- *
+ * Public: No
  */
 
 params ["_vehicle"];

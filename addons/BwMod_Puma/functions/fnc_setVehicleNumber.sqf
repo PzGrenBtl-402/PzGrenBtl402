@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Sets the vehicle number on the back of the SPz Puma. Must be executed on the server.
  *
- *  Description:
- *      Sets the vehicle number on the back of the SPz Puma. Must be executed on the server.
+ * Arguments:
+ * 0: SPz Puma <OBJECT>
+ * 1: Number string in the format "color_number", e.g. "red_a3" <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - SPz Puma.
- *      1: STRING - Number string in the format "color_number", e.g. "red_a3".
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [_this, "red_c3"] call PzGrenBtl402_BwMod_Puma_fnc_setVehicleNumber
  *
- *  Example:
- *      [_this, "red_c3"] call PzGrenBtl402_BwMod_Puma_fnc_setVehicleNumber
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]], ["_number", "", [""]]];

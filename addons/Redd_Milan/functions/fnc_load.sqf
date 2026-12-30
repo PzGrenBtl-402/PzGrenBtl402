@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Loads the milan.
  *
- *  Description:
- *      Loads the milan.
+ * Arguments:
+ * 0: Milan to load <OBJECT>
+ * 1: Player who loads the milan <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Milan to load.
- *      1: OBJECT - Player who loads the milan.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this, player] call PzGrenBtl402_Redd_Milan_fnc_load
  *
- *  Example:
- *      [this, player] call PzGrenBtl402_Redd_Milan_fnc_load
- *
+ * Public: No
  */
 
 params ["_milan", "_player"];

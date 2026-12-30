@@ -1,23 +1,22 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Rotates the turret, fires smoke, and plays missile warning sound louder.
  *
- *  Description:
- *      Rotates the turret, fires smoke, and plays missile warning sound louder.
+ * Arguments:
+ * 0: Target vehicle of the missile (Puma) <OBJECT>
+ * 1: Ammo class of missile <STRING>
+ * 2: Vehicle that fired the missile <OBJECT>
+ * 3: Unit that pulled the trigger <OBJECT>
+ * 4: Missile <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Target vehicle of the missile (Puma).
- *      1: STRING - Ammo class of missile.
- *      2: OBJECT - Vehicle that fired the missile.
- *      3: OBJECT - Unit that pulled the trigger.
- *      4: OBJECT - Missile.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_BwMod_Puma_fnc_incomingMissile
  *
- *  Example:
- *      _this call PzGrenBtl402_BwMod_Puma_fnc_incomingMissile
- *
+ * Public: No
  */
 
 #define GUNNER_TURRET [0]

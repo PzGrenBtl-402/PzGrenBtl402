@@ -1,23 +1,22 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Sets the view of the camera.
  *
- *  Description:
- *      Sets the view of the camera.
+ * Arguments:
+ * 0: The vehicle to attach to the camera <OBJECT>
+ * 1: Memory selection <STRING>
+ * 2: Viewing direction as relative offset <ARRAY>
+ * 3: Field of view <NUMBER>
+ * 4: Path to overlay texture for camera indicator <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - The vehicle to attach to the camera.
- *      1: STRING - Memory selection.
- *      2: ARRAY - Viewing direction as relative offset.
- *      3: NUMBER - Field of view.
- *      4: STRING - Path to overlay texture for camera indicator.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget, "cameraL", [-2500, 1500, -0.08], 0.5, "z\PzGrenBtl402\addons\BwMod_Puma\data\rsc\Puma_Monitor_9.paa"] call PzGrenBtl402_BwMod_Puma_fnc_setCamera
  *
- *  Example:
- *      [cursorTarget, "cameraL", [-2500, 1500, -0.08], 0.5, "z\PzGrenBtl402\addons\BwMod_Puma\data\rsc\Puma_Monitor_9.paa"] call PzGrenBtl402_BwMod_Puma_fnc_setCamera
- *
+ * Public: No
  */
 
 params ["_vehicle", "_camPosName", "_camDirHelperPos", "_camOffset", "_fov", "_indicatorOverlay"];

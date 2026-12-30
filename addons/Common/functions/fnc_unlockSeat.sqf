@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Unlocks the seat of the commander after getting moved out.
  *
- *  Description:
- *      Unlocks the seat of the commander after getting moved out.
+ * Arguments:
+ * 0: Unit <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Unit
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing
+ * Example:
+ * [player] call PzGrenBtl402_Common_fnc_unlockSeat
  *
- *  Example:
- *      [player] call PzGrenBtl402_Common_fnc_unlockSeat
- *
+ * Public: No
  */
 
 params ["_unit"];

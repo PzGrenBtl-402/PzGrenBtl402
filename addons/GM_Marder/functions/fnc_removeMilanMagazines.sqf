@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Removes all MILAN magazines of the Marder.
  *
- *  Description:
- *      Removes all MILAN magazines of the Marder.
+ * Arguments:
+ * 0: Marder <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Marder.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [cursorObject] call PzGrenBtl402_GM_Marder_fnc_removeMilanMagazines
  *
- *  Example:
- *      [cursorObject] call PzGrenBtl402_GM_Marder_fnc_removeMilanMagazines
- *
+ * Public: No
  */
 
 params ["_vehicle"];

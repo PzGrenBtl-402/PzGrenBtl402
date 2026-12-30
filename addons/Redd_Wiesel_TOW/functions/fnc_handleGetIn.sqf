@@ -1,22 +1,21 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Event triggered when someone gets in the vehicle.
  *
- *  Description:
- *      Event triggered when someone gets in the vehicle.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Role <STRING>
+ * 2: Unit <OBJECT>
+ * 3: Turret <ARRAY>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: STRING - Role
- *      2: OBJECT - Unit
- *      3: ARRAY - Turret
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Redd_Wiesel_TOW_fnc_handleGetIn
  *
- *  Example:
- *      _this call PzGrenBtl402_Redd_Wiesel_TOW_fnc_handleGetIn
- *
+ * Public: No
  */
 
 params ["_vehicle", "_role", "_unit", "_turret"];

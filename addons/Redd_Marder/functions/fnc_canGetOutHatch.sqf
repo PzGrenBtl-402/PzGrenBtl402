@@ -1,21 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if player can get out using the hatch.
  *
- *  Description:
- *      Checks if player can get out using the hatch.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
+ * 2: Hatch ("commander", "driver", "left", "right", "middle") <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
- *      2: STRING - Hatch ("commander", "driver", "left", "right", "middle")
+ * Return Value:
+ * Can get out using the hatch <BOOL>
  *
- *  Returns:
- *       BOOL - Can get out using the hatch.
+ * Example:
+ * [vehicle player, player, "commander"] call PzGrenBtl402_Redd_Marder_fnc_canGetOutHatch
  *
- *  Example:
- *      [vehicle player, player, "commander"] call PzGrenBtl402_Redd_Marder_fnc_canGetOutHatch
- *
+ * Public: No
  */
 
 params ["_veh", "_player", "_hatch"];

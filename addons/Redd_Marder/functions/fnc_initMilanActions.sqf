@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Initializes Milan actions.
  *
- *  Description:
- *      Initializes Milan actions.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Redd_Marder_fnc_initMilanActions
  *
- *  Example:
- *      _this call PzGrenBtl402_Redd_Marder_fnc_initMilanActions
- *
+ * Public: No
  */
 
 params ["_veh"];

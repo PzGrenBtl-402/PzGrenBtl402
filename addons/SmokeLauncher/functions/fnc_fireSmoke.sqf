@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Fires the smoke launcher of the vehicle.
  *
- *  Description:
- *      Fires the smoke launcher of the vehicle.
+ * Arguments:
+ * 0: Vehicle which should fire the smoke launcher <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle which should fire the smoke launcher.
+ * Return Value:
+ * Success <BOOL>
  *
- *  Returns:
- *      BOOL - Success.
+ * Example:
+ * [vehicle player] call PzGrenBtl402_SmokeLauncher_fnc_fireSmoke;
  *
- *  Example:
- *      [vehicle player] call PzGrenBtl402_SmokeLauncher_fnc_fireSmoke;
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]]];

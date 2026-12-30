@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Sorts ammo items according to given classname priority list
  *
- *  Description:
- *      Sorts ammo items according to given classname priority list
+ * Arguments:
+ * 0: Ammo items and their counts in format [classnames, counts] <ARRAY>
+ * 1: Classname priority list <ARRAY>
  *
- *  Parameter(s):
- *      0: ARRAY - Ammo items and their counts in format [classnames, counts]
- *      1: ARRAY - Classname priority list
+ * Return Value:
+ * Sorted ammo items according to priority list <ARRAY>
  *
- *  Returns:
- *      ARRAY - Sorted ammo items according to priority list
+ * Example:
+ * [_availableMagazines, _ammoItems] call PzGrenBtl402_Rearm_fnc_sortAvailableAmmoItems
  *
- *  Example:
- *      [_availableMagazines, _ammoItems] call PzGrenBtl402_Rearm_fnc_sortAvailableAmmoItems
- *
+ * Public: No
  */
 
 params ["_ammoItems", "_ammoItemPriority"];

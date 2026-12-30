@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: ACE, Timi007
+/*
+ * Author: ACE, Timi007
+ * Checks if unit has a wirecutter.
  *
- *  Description:
- *      Checks if unit has a wirecutter.
+ * Arguments:
+ * 0: Unit <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Unit.
+ * Return Value:
+ * Unit has a wirecutter <BOOL>
  *
- *  Returns:
- *       BOOL - Unit has a wirecutter.
+ * Example:
+ * [player] call PzGrenBtl402_Wirecutter_fnc_hasWirecutter
  *
- *  Example:
- *      [player] call PzGrenBtl402_Wirecutter_fnc_hasWirecutter
- *
+ * Public: No
  */
 
 params ["_unit"];

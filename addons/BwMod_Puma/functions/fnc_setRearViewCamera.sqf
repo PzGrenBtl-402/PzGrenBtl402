@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Sets the rear view camera.
  *
- *  Description:
- *      Sets the rear view camera.
+ * Arguments:
+ * 0: The vehicle to attach to the camera <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - The vehicle to attach to the camera.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_BwMod_Puma_fnc_setRearViewCamera
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_BwMod_Puma_fnc_setRearViewCamera
- *
+ * Public: No
  */
 
 params ["_vehicle"];

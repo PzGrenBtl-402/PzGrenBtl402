@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if player can get out of MG3.
  *
- *  Description:
- *      Checks if player can get out of MG3.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
+ * Return Value:
+ * Can get out of MG3 <BOOL>
  *
- *  Returns:
- *       BOOL - Can get out of MG3.
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canGetOutMG3
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canGetOutMG3
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

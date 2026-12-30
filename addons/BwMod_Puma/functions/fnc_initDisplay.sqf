@@ -1,20 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: marc_book, commy2, Timi007
+/*
+ * Author: marc_book, commy2, Timi007
+ * Entry point for display onLoad. Calls the replacement display draw function for the Puma gunner optics.
  *
- *  Description:
- *      Entry point for display onLoad. Calls the replacement
- *      display draw function for the Puma gunner optics.
+ * Arguments:
+ * See onLoad event handler parameter.
  *
- *  Parameter(s):
- *      See onLoad event handler parameter.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_BwMod_Puma_fn_initDisplay
  *
- *  Example:
- *      _this call PzGrenBtl402_BwMod_Puma_fn_initDisplay
- *
+ * Public: No
  */
 
 ["onLoad", _this, "RscUnitInfo", "IGUI"] call (uiNamespace getVariable "BIS_fnc_initDisplay");

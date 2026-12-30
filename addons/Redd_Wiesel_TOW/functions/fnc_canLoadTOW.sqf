@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Checks if the TOW can be loaded.
  *
- *  Description:
- *      Checks if the TOW can be loaded.
+ * Arguments:
+ * 0: Wiesel <OBJECT>
+ * 1: Player who loads TOW <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Wiesel.
- *      1: OBJECT - Player who loads TOW.
+ * Return Value:
+ * TOW can be loaded <BOOL>
  *
- *  Returns:
- *      BOOL - TOW can be loaded.
+ * Example:
+ * [this, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canLoadTOW
  *
- *  Example:
- *      [this, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canLoadTOW
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

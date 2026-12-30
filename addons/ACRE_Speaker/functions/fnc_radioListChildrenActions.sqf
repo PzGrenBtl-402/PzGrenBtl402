@@ -1,20 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Adds child actions for self-interaction. Adds an action to toggle the speaker of a radio.
  *
- *  Description:
- *      Adds child actions for self-interaction.
- *      Adds an action to toggle the speaker of a radio.
+ * Arguments:
+ * 0: Interaction Target (Player) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Interaction Target (Player)
+ * Return Value:
+ * ACE Child Actions <ARRAY>
  *
- *  Returns:
- *       ARRAY - ACE Child Actions
+ * Example:
+ * [player] call PzGrenBtl402_ACRE_Speaker_fnc_radioListChildrenActions
  *
- *  Example:
- *      [player] call PzGrenBtl402_ACRE_Speaker_fnc_radioListChildrenActions
- *
+ * Public: No
  */
 
 private _actions = _this call acre_ace_interact_fnc_radioListChildrenActions;

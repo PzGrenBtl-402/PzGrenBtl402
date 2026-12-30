@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns the smoke launcher muzzle of the vehicle.
  *
- *  Description:
- *      Returns the smoke launcher muzzle of the vehicle.
+ * Arguments:
+ * 0: Vehicle class <STRING>
  *
- *  Parameter(s):
- *      0: STRING - Vehicle class.
+ * Return Value:
+ * Smoke launcher muzzle <STRING>
  *
- *  Returns:
- *       STRING - Smoke launcher muzzle.
+ * Example:
+ * ["Redd_Marder_1A5_base"] call PzGrenBtl402_SmokeLauncher_fnc_getSmokeLauncher
  *
- *  Example:
- *      ["Redd_Marder_1A5_base"] call PzGrenBtl402_SmokeLauncher_fnc_getSmokeLauncher
- *
+ * Public: No
  */
 
 params [["_vehicleClass", "", [""]]];

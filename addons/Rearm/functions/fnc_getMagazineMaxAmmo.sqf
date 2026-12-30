@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns the maximum ammo capacity of the magazine.
  *
- *  Description:
- *      Returns the maximum ammo capacity of the magazine.
+ * Arguments:
+ * 0: Magazine classname <STRING>
  *
- *  Parameter(s):
- *      0: STRING - Magazine classname.
+ * Return Value:
+ * Maximum ammo capacity <NUMBER>
  *
- *  Returns:
- *      NUMBER - Maximum ammo capacity
+ * Example:
+ * ["Redd_MK20_HE_Mag"] call PzGrenBtl402_Rearm_fnc_getMagazineMaxAmmo
  *
- *  Example:
- *      ["Redd_MK20_HE_Mag"] call PzGrenBtl402_Rearm_fnc_getMagazineMaxAmmo
- *
+ * Public: No
  */
 
 params ["_magazineClass"];

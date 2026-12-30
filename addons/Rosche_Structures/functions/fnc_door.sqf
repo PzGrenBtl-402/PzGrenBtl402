@@ -1,21 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Opens/Closes door of a building. Checks if door is locked.
  *
- *  Description:
- *      Opens/Closes door of a building. Checks if door is locked.
+ * Arguments:
+ * 0: Building <OBJECT>
+ * 1: Door ID, e.g. Door_02 <STRING>
+ * 1: Target animation phase (1 = open, 0 = close) <NUMBER>
  *
- *  Parameter(s):
- *      0: OBJECT - Building.
- *      1: STRING - Door ID, e.g. Door_02.
- *      1: NUMBER - Target animation phase (1 = open, 0 = close).
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [this, "Door_01", 1] call PzGrenBtl402_Rosche_Structures_fnc_door
  *
- *  Example:
- *      [this, "Door_01", 1] call PzGrenBtl402_Rosche_Structures_fnc_door
- *
+ * Public: No
  */
 
 params [["_structure", objNull, [objNull]], ["_door", "Door_01", [""]], ["_targetPhase", 0, [0]]];

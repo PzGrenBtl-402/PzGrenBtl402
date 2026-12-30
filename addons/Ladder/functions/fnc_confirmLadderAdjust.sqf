@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Confirm ladder adjustments.
  *
- *  Description:
- *      Confirm ladder adjustments.
+ * Arguments:
+ * 0: Player <OBJECT>
+ * 1: Key pressed <NUMBER>
  *
- *  Parameter(s):
- *      0: OBJECT - Player.
- *      1: NUMBER - Key pressed.
+ * Return Value:
+ * Success
  *
- *  Returns:
- *       Success.
+ * Example:
+ * [player, 1] call PzGrenBtl402_Redd_Marder_fnc_confirmLadderAdjust
  *
- *  Example:
- *      [player, 1] call PzGrenBtl402_Redd_Marder_fnc_confirmLadderAdjust
- *
+ * Public: No
  */
 
 params ["_player", "_key"];

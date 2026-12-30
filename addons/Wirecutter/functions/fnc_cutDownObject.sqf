@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: gpgpgpgp, commy2, PabstMirror, mharis001, Timi007
+/*
+ * Author: gpgpgpgp, commy2, PabstMirror, mharis001, Timi007
+ * Starts cutting down a object.
  *
- *  Description:
- *      Starts cutting down a object.
+ * Arguments:
+ * 0: Unit <OBJECT>
+ * 0: Object <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Unit.
- *      0: OBJECT - Object.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [player, cursorObject] call PzGrenBtl402_Wirecutter_fnc_cutDownObject
  *
- *  Example:
- *      [player, cursorObject] call PzGrenBtl402_Wirecutter_fnc_cutDownObject
- *
+ * Public: No
  */
 
 params ["_unit", "_object"];

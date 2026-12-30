@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if other players currently rearm given magazine class of the vehicle.
  *
- *  Description:
- *      Checks if other players currently rearm given magazine class of the vehicle.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 2: Magazine class <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle.
- *      2: STRING - Magazine class.
+ * Return Value:
+ * No players currently rearm given magazine class <BOOL>
  *
- *  Returns:
- *      BOOL - No players currently rearm given magazine class.
+ * Example:
+ * [vehicle, "Redd_MK20_HE_Mag"] call PzGrenBtl402_Rearm_fnc_canRearm
  *
- *  Example:
- *      [vehicle, "Redd_MK20_HE_Mag"] call PzGrenBtl402_Rearm_fnc_canRearm
- *
+ * Public: No
  */
 
 params ["_vehicle", "_magazineClass"];

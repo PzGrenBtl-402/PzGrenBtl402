@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Handles the weapon fire event of units to check if someone triggered a trap.
  *
- *  Description:
- *      Handles the weapon fire event of units to check if someone triggered a trap.
+ * Arguments:
+ * See https://community.bistudio.com/wiki/Arma_3:_Event_Handlers#Fired
  *
- *  Parameter(s):
- *      See https://community.bistudio.com/wiki/Arma_3:_Event_Handlers#Fired
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Antiloot_fnc_handleFired
  *
- *  Example:
- *      _this call PzGrenBtl402_Antiloot_fnc_handleFired
- *
+ * Public: No
  */
 
 params ["_unit", "_weapon", "", "", "", "_magazine", "_projectile"];

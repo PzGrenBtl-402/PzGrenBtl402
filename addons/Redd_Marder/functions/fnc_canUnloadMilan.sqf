@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Returns true if MILAN can be unloaded.
  *
- *  Description:
- *      Returns true if MILAN can be unloaded.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player.
+ * Return Value:
+ * Can unload MILAN <BOOL>
  *
- *  Returns:
- *      BOOL - Can unload MILAN.
+ * Example:
+ * [cursorObject, player] call PzGrenBtl402_Redd_Marder_fnc_canLoadMilan
  *
- *  Example:
- *      [cursorObject, player] call PzGrenBtl402_Redd_Marder_fnc_canLoadMilan
- *
+ * Public: No
  */
 
 params ["_veh", "_player"];

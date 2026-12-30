@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Gets a the display name for a magazine.
  *
- *  Description:
- *      Gets a the display name for a magazine.
+ * Arguments:
+ * 0: Magazine Classname <STRING>
  *
- *  Parameter(s):
- *      0: STRING - Magazine Classname
+ * Return Value:
+ * Display Name <STRING>
  *
- *  Returns:
- *      STRING - Display Name
+ * Example:
+ * ["B_20mm_AP"] call PzGrenBtl402_Rearm_fnc_getMagazineName
  *
- *  Example:
- *      ["B_20mm_AP"] call PzGrenBtl402_Rearm_fnc_getMagazineName
- *
+ * Public: No
  */
 
 params [["_magazineClass", "", [""]]];

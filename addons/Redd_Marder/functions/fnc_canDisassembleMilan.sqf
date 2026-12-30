@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns true if MILAN can be disassembled.
  *
- *  Description:
- *      Returns true if MILAN can be disassembled.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player.
+ * Return Value:
+ * Can disassemble MILAN <BOOL>
  *
- *  Returns:
- *      BOOL - Can disassemble MILAN.
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canDisassembleMilan
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canDisassembleMilan
- *
+ * Public: No
  */
 
 params ["_veh", "_player"];

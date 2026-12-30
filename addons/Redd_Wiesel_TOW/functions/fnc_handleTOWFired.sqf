@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Event trigger when Wiesel fires a weapon.
  *
- *  Description:
- *      Event trigger when Wiesel fires a weapon.
+ * Arguments:
+ * 0: Wiesel <OBJECT>
+ * 1: Weapon class which fired <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Wiesel.
- *      1: STRING - Weapon class which fired.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this, "Redd_TOW"] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_handleTOWFired
  *
- *  Example:
- *      [this, "Redd_TOW"] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_handleTOWFired
- *
+ * Public: No
  */
 
 params ["_vehicle", "_weapon"];

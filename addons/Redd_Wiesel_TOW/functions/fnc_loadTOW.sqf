@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Loads the TOW.
  *
- *  Description:
- *      Loads the TOW.
+ * Arguments:
+ * 0: Wiesel <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Wiesel.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_loadTOW
  *
- *  Example:
- *      [this] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_loadTOW
- *
+ * Public: No
  */
 
 params ["_vehicle"];

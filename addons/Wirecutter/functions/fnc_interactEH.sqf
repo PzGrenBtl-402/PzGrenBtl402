@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: PabstMirror, mharis001, Timi007
+/*
+ * Author: PabstMirror, mharis001, Timi007
+ * Dynamically adds "Cut Fence" actions to nearby fences when interact_menu is opened.
  *
- *  Description:
- *      Dynamically adds "Cut Fence" actions to nearby fences when interact_menu is opened.
+ * Arguments:
+ * 0: Interact Menu Type (0 - World, 1 - Self) <NUMBER>
  *
- *  Parameter(s):
- *      0: NUMBER - Interact Menu Type (0 - World, 1 - Self)
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing
+ * Example:
+ * [0] call PzGrenBtl402_Wirecutter_fnc_interactEH
  *
- *  Example:
- *      [0] call PzGrenBtl402_Wirecutter_fnc_interactEH
- *
+ * Public: No
  */
 params ["_interactionType"];
 

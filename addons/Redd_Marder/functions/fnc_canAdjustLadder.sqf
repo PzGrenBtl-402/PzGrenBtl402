@@ -1,21 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if player can adjust attached ladder on vehicle.
  *
- *  Description:
- *      Checks if player can adjust attached ladder on vehicle.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player <OBJECT>
+ * 2: Vehicle side (left or right) <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player.
- *      2: STRING - Vehicle side (left or right).
+ * Return Value:
+ * Can adjust ladder <BOOL>
  *
- *  Returns:
- *       BOOLEAN - Can adjust ladder.
+ * Example:
+ * [vehicle player, player, "left"] call PzGrenBtl402_Redd_Marder_fnc_canAdjustLadder
  *
- *  Example:
- *      [vehicle player, player, "left"] call PzGrenBtl402_Redd_Marder_fnc_canAdjustLadder
- *
+ * Public: No
  */
 
 params ["_veh", "_player", "_side"];

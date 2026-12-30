@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Rocko, Ruthberg, Timi007
+/*
+ * Author: Rocko, Ruthberg, Timi007
+ * Handles lengthening and tilting of the ladder
  *
- *  Description:
- *      Handles lengthening and tilting of the ladder
+ * Arguments:
+ * 0: Amount scrolled <NUMBER>
  *
- *  Parameter(s):
- *      0: NUMBER - Amount scrolled
+ * Return Value:
+ * Handled <BOOL>
  *
- *  Returns:
- *       BOOLEAN - Handled
+ * Example:
+ * [1] call PzGrenBtl402_Redd_Marder_fnc_handleScrollWheel
  *
- *  Example:
- *      [1] call PzGrenBtl402_Redd_Marder_fnc_handleScrollWheel
- *
+ * Public: No
  */
 
 params ["_scroll"];

@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if player can get into TOW.
  *
- *  Description:
- *      Checks if player can get into TOW.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
+ * Return Value:
+ * Can get into TOW <BOOL>
  *
- *  Returns:
- *       BOOL - Can get into TOW.
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canGetInTOW
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canGetInTOW
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

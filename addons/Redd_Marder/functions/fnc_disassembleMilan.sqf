@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Disassemble MILAN.
  *
- *  Description:
- *      Disassemble MILAN.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [vehicle player] call PzGrenBtl402_Redd_Marder_fnc_canDisassembleMilan
  *
- *  Example:
- *      [vehicle player] call PzGrenBtl402_Redd_Marder_fnc_canDisassembleMilan
- *
+ * Public: No
  */
 
 params ["_veh"];

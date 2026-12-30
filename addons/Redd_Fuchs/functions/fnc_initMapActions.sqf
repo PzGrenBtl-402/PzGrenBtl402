@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Add action to Fuchs for placing map onto the vehicle.
  *
- *  Description:
- *      Add action to Fuchs for placing map onto the vehicle.
+ * Arguments:
+ * 0: Fuchs <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Fuchs.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_Redd_Fuchs_fnc_initMapActions
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_Redd_Fuchs_fnc_initMapActions
- *
+ * Public: No
  */
 
 params ["_veh"];

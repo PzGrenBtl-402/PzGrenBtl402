@@ -1,23 +1,22 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Handle trap trigger event by detonating a explosive at the object position. Should be executed on
+ * the server.
  *
- *  Description:
- *      Handle trap trigger event by detonating a explosive at the object position.
- *      Should be executed on the server.
+ * Arguments:
+ * 0: Type of object that contains the trap ("projectile", "container") <STRING>
+ * 1: The object that contains the trap <OBJECT>
+ * 2: The unit that triggered the trap <OBJECT>
  *
- *  Parameter(s):
- *      0: STRING - Type of object that contains the trap ("projectile", "container").
- *      1: OBJECT - The object that contains the trap.
- *      2: OBJECT - The unit that triggered the trap.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * ["projectile", _projectile, _unit] call PzGrenBtl402_Antiloot_fnc_detonate
+ * ["container", _container, _unit] call PzGrenBtl402_Antiloot_fnc_detonate
  *
- *  Example:
- *      ["projectile", _projectile, _unit] call PzGrenBtl402_Antiloot_fnc_detonate
- *      ["container", _container, _unit] call PzGrenBtl402_Antiloot_fnc_detonate
- *
+ * Public: No
  */
 
 params [["_type", "", [""]], ["_obj", objNull, [objNull]], ["_unit", objNull, [objNull]]];

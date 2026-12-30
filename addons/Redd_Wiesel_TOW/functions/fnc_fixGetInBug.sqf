@@ -1,19 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Unlocks the commander and loader turret. This is here for emergencies should the normal system
+ * not unlock the seat.
  *
- *  Description:
- *      Unlocks the commander and loader turret. This is here for emergencies should the normal system not unlock the seat.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_fixGetInBug
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_fixGetInBug
- *
+ * Public: No
  */
 
 params ["_vehicle"];

@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries
+/*
+ * Author: Lemonberries
+ * Assembles MILAN (only the Tripod; ammo has to be loaded separately)
  *
- *  Description:
- *      Assembles MILAN (only the Tripod; ammo has to be loaded separately)
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_assembleMilan
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_assembleMilan
- *
+ * Public: No
  */
 
 params ["_veh"];

@@ -1,19 +1,15 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Toggles between AP and HE for the MK20 gun from Redd and GM.
  *
- *  Description:
- *      Toggles between AP and HE for the MK20 gun from Redd and GM.
+ * Return Value:
+ * Handled <BOOL>
  *
- *  Parameter(s):
- *      None
+ * Example:
+ * call PzGrenBtl402_Common_fnc_toggleHEAP
  *
- *  Returns:
- *       BOOL - Handled
- *
- *  Example:
- *      call PzGrenBtl402_Common_fnc_toggleHEAP
- *
+ * Public: No
  */
 
 private _player = call CBA_fnc_currentUnit;
