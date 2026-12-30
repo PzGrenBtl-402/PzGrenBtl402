@@ -19,7 +19,7 @@
 
 params [["_veh", objNull, [objNull]], ["_ladderOffset", [0, 0, 0], [[]]], ["_ladderDir", 0, [0]]];
 
-if (isNull _veh) exitWith {};
+if (isNull _veh) exitWith {objNull};
 
 private _ladder = "ACE_TacticalLadder" createVehicle [0, 0, 0];
 

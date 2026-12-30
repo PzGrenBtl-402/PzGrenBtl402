@@ -6,7 +6,7 @@
  * Arguments:
  * 0: The unit <OBJECT>
  * 1: The vehicle with a selection <OBJECT>
- * 2: The selection name on the vehicle. E.g. "shell_eject_pos" for turret, "machinegun_eject_pos" for mg, "smoke9_pos" for smoke launcher <OBJECT>
+ * 2: The selection name on the vehicle. E.g. "shell_eject_pos" for turret, "machinegun_eject_pos" for mg, "smoke9_pos" for smoke launcher <STRING>
  *
  * Return Value:
  * Distance between selection pos and unit <NUMBER>

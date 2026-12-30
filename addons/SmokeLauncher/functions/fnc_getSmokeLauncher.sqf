@@ -17,7 +17,7 @@
 
 params [["_vehicleClass", "", [""]]];
 
-if (_vehicleClass isEqualTo "") exitWith {ERROR("Empty vehicle class.")};
+if (_vehicleClass isEqualTo "") exitWith {ERROR("Empty vehicle class."); ""};
 
 GVAR(smokeLauncherMuzzleCache) getOrDefaultCall [_vehicleClass, {
     getText (configFile >> "CfgVehicles" >> _vehicleClass >> "PzGrenBtl402_smokeLauncherMuzzle")

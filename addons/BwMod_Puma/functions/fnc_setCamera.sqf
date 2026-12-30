@@ -7,8 +7,9 @@
  * 0: The vehicle to attach to the camera <OBJECT>
  * 1: Memory selection <STRING>
  * 2: Viewing direction as relative offset <ARRAY>
- * 3: Field of view <NUMBER>
- * 4: Path to overlay texture for camera indicator <STRING>
+ * 3: Helper position for camera to look at <ARRAY>
+ * 4: Field of view <NUMBER>
+ * 5: Path to overlay texture for camera indicator <STRING>
  *
  * Return Value:
  * None

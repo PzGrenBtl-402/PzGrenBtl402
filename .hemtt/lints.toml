@@ -3,3 +3,7 @@ options.ignore = [
     "PZGRENBTL402_RECOMPILES",
     "PZGRENBTL402_PREP_RECOMPILE"
 ]
+
+[sqf.invalid_args]
+options.header_regex = "ace"
+# options.check_function_calls = true
