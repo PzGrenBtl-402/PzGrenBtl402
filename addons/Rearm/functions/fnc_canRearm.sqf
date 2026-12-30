@@ -5,7 +5,7 @@
  *
  * Arguments:
  * 0: Vehicle <OBJECT>
- * 2: Magazine class <STRING>
+ * 1: Magazine class <STRING>
  *
  * Return Value:
  * No players currently rearm given magazine class <BOOL>

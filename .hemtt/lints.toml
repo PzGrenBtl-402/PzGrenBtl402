@@ -6,4 +6,4 @@ options.ignore = [
 
 [sqf.invalid_args]
 options.header_regex = "ace"
-# options.check_function_calls = true
+options.check_function_calls = true
