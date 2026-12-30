@@ -1,21 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Mishkar, Timi007
+/*
+ * Author: Mishkar, Timi007
+ * Player action to get out of a marder through the hatch.
  *
- *  Description:
- *      Player action to get out of a marder through the hatch.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player which gets out <OBJECT>
+ * 2: Hatch ("commander", "driver", "left", "right", "middle") <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player which gets out.
- *      2: STRING - Hatch ("commander", "driver", "left", "right", "middle")
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [vehicle player, player, "commander"] call PzGrenBtl402_Redd_Marder_fnc_getOutHatch
  *
- *  Example:
- *      [vehicle player, player, "commander"] call PzGrenBtl402_Redd_Marder_fnc_getOutHatch
- *
+ * Public: No
  */
 
 params ["_vehicle", "_unit", "_hatch"];

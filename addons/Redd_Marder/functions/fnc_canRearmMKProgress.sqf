@@ -1,20 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Check if given MK20 magazine of vehicle can be rearmed. Used to check during rearming
  *
- *  Description:
- *      Check if given MK20 magazine of vehicle can be rearmed. Used to check during rearming
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle.
- *      1: OBJECT - Player.
+ * Return Value:
+ * Can rearm <BOOL>
  *
- *  Returns:
- *      BOOLEAN - Can rearm.
+ * Example:
+ * [_target, _this, "gm_425Rnd_20x139mm_hei_t_dm81"] call
+ * PzGrenBtl402_GM_Marder_fnc_canRearmMKProgress
  *
- *  Example:
- *      [_target, _this, "gm_425Rnd_20x139mm_hei_t_dm81"] call PzGrenBtl402_GM_Marder_fnc_canRearmMKProgress
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

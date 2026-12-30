@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Mishkar, Timi007
+/*
+ * Author: Mishkar, Timi007
+ * Closes ramp of the Marder.
  *
- *  Description:
- *      Closes ramp of the Marder.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Close ramp instantly, do not play animation. (default: false) <BOOL>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: BOOL - Close ramp instantly, do not play animation. (default: false)
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [cursorObject] call PzGrenBtl402_GM_Marder_fnc_closeRamp
  *
- *  Example:
- *      [cursorObject] call PzGrenBtl402_GM_Marder_fnc_closeRamp
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]], ["_instantly", false, [false]]];

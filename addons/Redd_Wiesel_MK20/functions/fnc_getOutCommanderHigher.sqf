@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Gets out of the higher position commander seat.
  *
- *  Description:
- *      Gets out of the higher position commander seat.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Wiesel_MK20_fnc_getOutCommanderHigher
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Wiesel_MK20_fnc_getOutCommanderHigher
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

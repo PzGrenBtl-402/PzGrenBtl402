@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns all grenades where the fragmentation sleeve can be switched.
  *
- *  Description:
- *      Returns all grenades where the fragmentation sleeve can be switched.
+ * Arguments:
+ * 0: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Player.
+ * Return Value:
+ * ACE actions
  *
- *  Returns:
- *      ACE actions.
+ * Example:
+ * [player] call PzGrenBtl402_GM_Weapons_fnc_getGrenadeChildren
  *
- *  Example:
- *      [player] call PzGrenBtl402_GM_Weapons_fnc_getGrenadeChildren
- *
+ * Public: No
  */
 
 params ["_unit"];

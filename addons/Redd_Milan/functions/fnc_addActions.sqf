@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries
+/*
+ * Author: Lemonberries
+ * Adds load and unload actions to milan.
  *
- *  Description:
- *      Adds load and unload actions to milan.
+ * Arguments:
+ * 0: Milan to add the actions to <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Milan to add the actions to.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this] call PzGrenBtl402_Redd_Milan_fnc_addActions
  *
- *  Example:
- *      [this] call PzGrenBtl402_Redd_Milan_fnc_addActions
- *
+ * Public: No
  */
 
 params ["_milan"];

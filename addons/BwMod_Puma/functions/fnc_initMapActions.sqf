@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Add action to Puma for placing map onto the vehicle.
  *
- *  Description:
- *      Add action to Puma for placing map onto the vehicle.
+ * Arguments:
+ * 0: Puma <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Puma.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_BwMod_Puma_fnc_initMapActions
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_BwMod_Puma_fnc_initMapActions
- *
+ * Public: No
  */
 
 params ["_veh"];

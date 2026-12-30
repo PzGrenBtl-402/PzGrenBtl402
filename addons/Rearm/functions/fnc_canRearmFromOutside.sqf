@@ -1,23 +1,22 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns true if player can rearm vehicle from the outside on a selection.
  *
- *  Description:
- *      Returns true if player can rearm vehicle from the outside on a selection.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player <OBJECT>
+ * 2: Selection <STRING>
+ * 3: Max radius from the selection <NUMBER>
+ * 4: Magazine class <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player.
- *      2: STRING - Selection.
- *      3: NUMBER - Max radius from the selection.
- *      4: STRING - Magazine class.
+ * Return Value:
+ * Can rearm from outside <BOOL>
  *
- *  Returns:
- *      BOOL - Can rearm from outside.
+ * Example:
+ * [cursorObject, player, "machinegun_eject_pos", 2, "Redd_MK20_HE_Mag"] call PzGrenBtl402_Rearm_fnc_canRearmFromOutside
  *
- *  Example:
- *      [cursorObject, player, "machinegun_eject_pos", 2, "Redd_MK20_HE_Mag"] call PzGrenBtl402_Rearm_fnc_canRearmFromOutside
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player", "_selection", "_radius", "_magazineClass"];

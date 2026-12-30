@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: commy2, Max, Timi007
+/*
+ * Author: commy2, Max, Timi007
+ * Displays a rear view camera/commander camera.
  *
- *  Description:
- *      Displays a rear view camera/commander camera.
+ * Arguments:
+ * 0: Puma <OBJECT>
+ * 0: Camera index (0-4) or -1 to disable <NUMBER>
  *
- *  Parameter(s):
- *      0: OBJECT - Puma.
- *      0: NUMBER - Camera index (0-4) or -1 to disable.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Noting.
+ * Example:
+ * [vehicle player, 0] call PzGrenBtl402_BwMod_Puma_fnc_rearViewCamCargo
  *
- *  Example:
- *      [vehicle player, 0] call PzGrenBtl402_BwMod_Puma_fnc_rearViewCamCargo
- *
+ * Public: No
  */
 
 #define ACTIVE_POS [0.330 * safeZoneW + safeZoneX, 0.277 * safeZoneH + safeZoneY, 0.34 * safeZoneW, 0.455 * safeZoneH]

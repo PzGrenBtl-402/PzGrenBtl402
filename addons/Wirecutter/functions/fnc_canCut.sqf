@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if object can be cut down.
  *
- *  Description:
- *      Checks if object can be cut down.
+ * Arguments:
+ * 0: Object to cut <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Object to cut.
+ * Return Value:
+ * Object can be cut <BOOL>
  *
- *  Returns:
- *       BOOL - Object can be cut.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_Wirecutter_fnc_canCut
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_Wirecutter_fnc_canCut
- *
+ * Public: No
  */
 
 params ["_object"];

@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Returns true if MILAN can be loaded.
  *
- *  Description:
- *      Returns true if MILAN can be loaded.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: OBJECT - Player.
+ * Return Value:
+ * Can load MILAN <BOOL>
  *
- *  Returns:
- *      BOOL - Can load MILAN.
+ * Example:
+ * [this, player] call PzGrenBtl402_GM_Marder_fnc_canLoadMilan
  *
- *  Example:
- *      [this, player] call PzGrenBtl402_GM_Marder_fnc_canLoadMilan
- *
+ * Public: No
  */
 
 params ["_veh", "_player"];

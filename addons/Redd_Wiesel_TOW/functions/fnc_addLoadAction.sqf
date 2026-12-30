@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries
+/*
+ * Author: Lemonberries
+ * Adds tow load action to wiesel.
  *
- *  Description:
- *      Adds tow load action to wiesel.
+ * Arguments:
+ * 0: Wiesel <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Wiesel.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_addLoadAction
  *
- *  Example:
- *      [this, player] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_addLoadAction
- *
+ * Public: No
  */
 
 params ["_veh"];

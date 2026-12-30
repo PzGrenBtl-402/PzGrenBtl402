@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Rocko, Ruthberg, Timi007
+/*
+ * Author: Rocko, Ruthberg, Timi007
+ * Adjust tactical ladder.
  *
- *  Description:
- *      Adjust tactical ladder.
+ * Arguments:
+ * 0: Ladder <OBJECT>
+ * 0: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Ladder.
- *      0: OBJECT - Player.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Redd_Marder_fnc_adjustLadder
  *
- *  Example:
- *      _this call PzGrenBtl402_Redd_Marder_fnc_adjustLadder
- *
+ * Public: No
  */
 
 params ["_ladder", "_player"];

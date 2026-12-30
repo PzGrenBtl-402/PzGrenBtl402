@@ -1,22 +1,21 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns all available ammo items in the vehicle inventory which should be used to rearm.
  *
- *  Description:
- *      Returns all available ammo items in the vehicle inventory which should be used to rearm.
+ * Arguments:
+ * 0: Vehicle where the items are located <OBJECT>
+ * 1: Array of magazine items (STRING) which should be used to rearm <ARRAY>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle where the items are located
- *      1: ARRAY - Array of magazine items (STRING) which should be used to rearm.
+ * Return Value:
+ * Ammo item available in the vehicle to rearm it in format [[classnames], [ammo counts]].
+ * If no items are compatible, empty array is returned <ARRAY>
  *
- *  Returns:
- *      ARRAY - Ammo item available in the vehicle to rearm it in format [[classnames], [ammo counts]].
- *              If no items are compatible, empty array is returned.
+ * Example:
+ * [SPz_0, ["pzgrenbtl402_rearm_mk20_he_ammo"]] call PzGrenBtl402_Rearm_fnc_getAvailableAmmoItems =
+ * [["pzgrenbtl402_rearm_mk20_he_ammo", "pzgrenbtl402_rearm_mk20_he_ammo"], [25, 25]]
  *
- *  Example:
- *      [SPz_0, ["pzgrenbtl402_rearm_mk20_he_ammo"]] call PzGrenBtl402_Rearm_fnc_getAvailableAmmoItems =
- *      [["pzgrenbtl402_rearm_mk20_he_ammo", "pzgrenbtl402_rearm_mk20_he_ammo"], [25, 25]]
- *
+ * Public: No
  */
 
 params ["_vehicle", "_ammoItems"];

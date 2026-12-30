@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Empty M120 Mortar magazine after one shot was fired.
  *
- *  Description:
- *      Empty M120 Mortar magazine after one shot was fired.
+ * Arguments:
+ * 0: M120 Mortar <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - M120 Mortar.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Redd_ACE_Compat_fnc_m120HandleFired
  *
- *  Example:
- *      _this call PzGrenBtl402_Redd_ACE_Compat_fnc_m120HandleFired
- *
+ * Public: No
  */
 
 params ["_mortar"];

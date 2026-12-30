@@ -1,27 +1,26 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Returns the ammo items and their count which should be used to rearm.
  *
- *  Description:
- *      Returns the ammo items and their count which should be used to rearm.
+ * Arguments:
+ * 0: Array of preferred ammo items (STRING) which should be used to rearm <ARRAY>
+ * 1: Available magazines in the vehicle which can be used to rearm <ARRAY>
+ * 2: Total number of round to rearm <NUMBER>
  *
- *  Parameter(s):
- *      0: ARRAY - Array of preferred ammo items (STRING) which should be used to rearm.
- *      1: ARRAY - Available magazines in the vehicle which can be used to rearm.
- *      2: NUMBER - Total number of round to rearm.
+ * Return Value:
+ * Ammo item which should be used to rearm in format [[classnames], [ammo counts]].
+ * If no ammo items fit in the vehicle magazine because its full, an empty array is returned <ARRAY>
  *
- *  Returns:
- *      ARRAY - Ammo item which should be used to rearm in format [[classnames], [ammo counts]].
- *              If no ammo items fit in the vehicle magazine because its full, an empty array is returned.
+ * Example:
+ * [
+ *     ["hlc_250Rnd_762x51_B_MG3", "hlc_100Rnd_762x51_B_MG3"],
+ *     [["hlc_250Rnd_762x51_B_MG3", "hlc_100Rnd_762x51_B_MG3", "hlc_250Rnd_762x51_B_MG3"], [250, 100, 250]],
+ *     450
+ * ] call PzGrenBtl402_Rearm_fnc_getRefillAmmoItems =
+ * [["hlc_250Rnd_762x51_B_MG3", "hlc_100Rnd_762x51_B_MG3"], [250, 100]]
  *
- *  Example:
- *      [
- *          ["hlc_250Rnd_762x51_B_MG3", "hlc_100Rnd_762x51_B_MG3"],
- *          [["hlc_250Rnd_762x51_B_MG3", "hlc_100Rnd_762x51_B_MG3", "hlc_250Rnd_762x51_B_MG3"], [250, 100, 250]],
- *          450
- *      ] call PzGrenBtl402_Rearm_fnc_getRefillAmmoItems =
- *      [["hlc_250Rnd_762x51_B_MG3", "hlc_100Rnd_762x51_B_MG3"], [250, 100]]
- *
+ * Public: No
  */
 
 params ["_ammoItems", "_availableMagazines", "_roundsToRearm"];

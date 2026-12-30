@@ -1,22 +1,21 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Switches the grenades between the version with or without fragmentation sleeve.
  *
- *  Description:
- *      Switches the grenades between the version with or without fragmentation sleeve.
+ * Arguments:
+ * 0: Player <OBJECT>
+ * 1: Mount frag (true) or remove frag (false) <BOOL>
+ * 2: Grenade to remove <STRING>
+ * 3: Grenade to add <STRING>
  *
- *  Parameter(s):
- *      0: OBJECT - Player.
- *      1: BOOLEAN - Mount frag (true) or remove frag (false).
- *      2: STRING - Grenade to remove.
- *      3: STRING - Grenade to add.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [player, false, "gm_handgrenade_frag_dm51a1", "gm_handgrenade_conc_dm51a1"] call PzGrenBtl402_GM_Weapons_fnc_mountFrag
  *
- *  Example:
- *      [player, false, "gm_handgrenade_frag_dm51a1", "gm_handgrenade_conc_dm51a1"] call PzGrenBtl402_GM_Weapons_fnc_mountFrag
- *
+ * Public: No
  */
 
 params ["_unit", "_mountFrag", "_itemToRemove", "_itemToAdd"];

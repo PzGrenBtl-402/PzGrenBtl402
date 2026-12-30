@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Handles a unit picking up items and triggering a trap.
  *
- *  Description:
- *      Handles a unit picking up items and triggering a trap.
+ * Arguments:
+ * See https://community.bistudio.com/wiki/Arma_3:_Event_Handlers#Take
  *
- *  Parameter(s):
- *      See https://community.bistudio.com/wiki/Arma_3:_Event_Handlers#Take
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Antiloot_fnc_handleTake
  *
- *  Example:
- *      _this call PzGrenBtl402_Antiloot_fnc_handleTake
- *
+ * Public: No
  */
 
 params ["_unit", "_container", "_item"];

@@ -1,19 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if any player is able to get in commander seat of given vehicle.
+ * Does not check if seat are locked.
  *
- *  Description:
- *      Checks if any player is able to get in commander seat of given vehicle. Does not check if seat are locked.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle.
+ * Return Value:
+ * Can get in commander <BOOL>
  *
- *  Returns:
- *       BOOL - Can get in commander.
+ * Example:
+ * [cursorObject] call PzGrenBtl402_Redd_Wiesel_MK20_fnc_canGetInCommander
  *
- *  Example:
- *      [cursorObject] call PzGrenBtl402_Redd_Wiesel_MK20_fnc_canGetInCommander
- *
+ * Public: No
  */
 
 params ["_vehicle"];

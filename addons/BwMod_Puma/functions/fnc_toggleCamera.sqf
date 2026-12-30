@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: commy2, Timi007
+/*
+ * Author: commy2, Timi007
+ * Toggles the cargo cameras or rear view camera.
  *
- *  Description:
- *      Toggles the cargo cameras or rear view camera.
+ * Arguments:
+ * 0: 1 for next camera, -1 for previous <NUMBER>
  *
- *  Parameter(s):
- *      0: NUMBER - 1 for next camera, -1 for previous.
+ * Return Value:
+ * Handled <BOOL>
  *
- *  Returns:
- *       BOOL - Handled.
+ * Example:
+ * [1] call PzGrenBtl402_BwMod_Puma_fnc_toggleCamera
  *
- *  Example:
- *      [1] call PzGrenBtl402_BwMod_Puma_fnc_toggleCamera
- *
+ * Public: No
  */
 
 params [["_direction", 1, [0]]];

@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Disassembles the milan.
  *
- *  Description:
- *      Disassembles the milan.
+ * Arguments:
+ * 0: Milan <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Milan.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this] call PzGrenBtl402_Redd_Milan_fnc_disassemble
  *
- *  Example:
- *      [this] call PzGrenBtl402_Redd_Milan_fnc_disassemble
- *
+ * Public: No
  */
 
 params ["_milan"];

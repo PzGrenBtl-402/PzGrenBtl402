@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Gets into the Milan.
  *
- *  Description:
- *      Gets into the Milan.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_getInMilan
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_getInMilan
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

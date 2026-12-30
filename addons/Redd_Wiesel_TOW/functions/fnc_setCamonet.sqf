@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Sets camonet on Wiesel.
  *
- *  Description:
- *      Sets camonet on Wiesel.
+ * Arguments:
+ * 0: Marder <OBJECT>
+ * 1: Set (true) or remove (false) camonet <BOOL>
  *
- *  Parameter(s):
- *      0: OBJECT - Marder.
- *      1: BOOLEAN - Set (true) or remove (false) camonet.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this, true] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_setCamonet
  *
- *  Example:
- *      [this, true] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_setCamonet
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]], ["_setCamonet", true, [true]]];

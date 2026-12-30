@@ -1,22 +1,21 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Handles success and error case of progress bar.
  *
- *  Description:
- *      Handles success and error case of progress bar.
+ * Arguments:
+ * 0: Arguments from fnc_rearm <ARRAY>
+ * 1: Elapsed Time <NUMBER>
+ * 2: Total time rearming will take <NUMBER>
+ * 3: Error code of progress bar <NUMBER>
  *
- *  Parameter(s):
- *      0: ARRAY - Arguments from fnc_rearm.
- *      1: NUMBER - Elapsed Time.
- *      2: NUMBER - Total time rearming will take.
- *      3: NUMBER - Error code of progress bar.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Rearm_fnc_rearmFinished
  *
- *  Example:
- *      _this call PzGrenBtl402_Rearm_fnc_rearmFinished
- *
+ * Public: No
  */
 
 params ["_args", "_elapsedTime", "_totalTime", "_errorCode"];

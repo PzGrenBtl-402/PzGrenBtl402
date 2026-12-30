@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries, Timi007
+/*
+ * Author: Lemonberries, Timi007
+ * Unloads the MILAN.
  *
- *  Description:
- *      Unloads the MILAN.
+ * Arguments:
+ * 0: Milan to unload <OBJECT>
+ * 1: Player who unloads the milan <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Milan to unload.
- *      1: OBJECT - Player who unloads the milan.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [this, player] call PzGrenBtl402_GM_Milan_fnc_unload
  *
- *  Example:
- *      [this, player] call PzGrenBtl402_GM_Milan_fnc_unload
- *
+ * Public: No
  */
 
 params ["_milan", "_player"];

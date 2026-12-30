@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Mishkar, Timi007
+/*
+ * Author: Mishkar, Timi007
+ * Initializes Ladder actions.
  *
- *  Description:
- *      Initializes Ladder actions.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * _this call PzGrenBtl402_Redd_Marder_fnc_initLadderActions
  *
- *  Example:
- *      _this call PzGrenBtl402_Redd_Marder_fnc_initLadderActions
- *
+ * Public: No
  */
 
 params ["_veh"];

@@ -1,21 +1,20 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Handles each frame durring the rearm progressBar.
  *
- *  Description:
- *      Handles each frame durring the rearm progressBar.
+ * Arguments:
+ * 0: Arguments from fnc_rearm <ARRAY>
+ * 1: Elapsed Time <NUMBER>
+ * 2: Total time rearming will take <NUMBER>
  *
- *  Parameter(s):
- *      0: ARRAY - Arguments from fnc_rearm.
- *      1: NUMBER - Elapsed Time.
- *      2: NUMBER - Total time rearming will take.
+ * Return Value:
+ * Keep going (on missing item or error return false) <BOOL>
  *
- *  Returns:
- *      BOOL - Keep going (on missing item or error return false)
+ * Example:
+ * _this call PzGrenBtl402_Rearm_fnc_rearmProgress
  *
- *  Example:
- *      _this call PzGrenBtl402_Rearm_fnc_rearmProgress
- *
+ * Public: No
  */
 
 params ["_args", "_elapsedTime", "_totalTime"];

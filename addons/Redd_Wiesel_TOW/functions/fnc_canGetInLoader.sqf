@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if any player is able to get in loader seat of given vehicle. Does not check if seat are locked.
  *
- *  Description:
- *      Checks if any player is able to get in loader seat of given vehicle. Does not check if seat are locked.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle.
+ * Return Value:
+ * Can get in loader <BOOL>
  *
- *  Returns:
- *       BOOL - Can get in loader.
+ * Example:
+ * [cursorObject] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canGetInLoader
  *
- *  Example:
- *      [cursorObject] call PzGrenBtl402_Redd_Wiesel_TOW_fnc_canGetInLoader
- *
+ * Public: No
  */
 
 params ["_vehicle"];

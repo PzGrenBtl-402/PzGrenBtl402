@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if player can get into Milan.
  *
- *  Description:
- *      Checks if player can get into Milan.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
+ * Return Value:
+ * Can get into Milan <BOOL>
  *
- *  Returns:
- *       BOOL - Can get into Milan.
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canGetInMilan
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canGetInMilan
- *
+ * Public: No
  */
 
 params ["_veh", "_player"];

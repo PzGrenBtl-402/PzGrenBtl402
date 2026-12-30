@@ -1,19 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: BWMod-Team, Timi007
+/*
+ * Author: BWMod-Team, Timi007
+ * Entry point for display onLoad. Calls the replacement
+ * display draw function for the Puma missile warning radar.
  *
- *  Description:
- *      Description
+ * Arguments:
+ * See onLoad event handler parameter.
  *
- *  Parameter(s):
- *      0: TYPE - Parameter description
+ * Return Value:
+ * None
  *
- *  Returns:
- *       TYPE - Description
+ * Example:
+ * _this call PzGrenBtl402_BwMod_Puma_fnc_onDrawRadar
  *
- *  Example:
- *      _this call PzGrenBtl402_BwMod_Puma_fnc_onDrawRadar
- *
+ * Public: No
  */
 
 private _unit = player;

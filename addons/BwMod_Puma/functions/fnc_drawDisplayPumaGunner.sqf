@@ -1,22 +1,21 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Wrapper around the BWMod Puma gunner display script. Calls the original script, then replaces the
+ * distance digits with the current zeroing distance instead of the lasered range.
+ * This function is called once per frame.
  *
- *  Description:
- *      Wrapper around the BWMod Puma gunner display script. Calls the
- *      original script, then replaces the distance digits with the
- *      current zeroing distance instead of the lasered range.
- *      This function is called once per frame.
+ * Arguments:
+ * 0: onLoad event handler displays parameter <ARRAY>
+ *     0: Puma gunner display <DISPLAY>
  *
- *  Parameter(s):
- *      0: DISPLAY - Puma gunner display.
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * _this call PzGrenBtl402_BwMod_Puma_fnc_drawDisplayPumaGunner
  *
- *  Example:
- *      _this call PzGrenBtl402_BwMod_Puma_fnc_drawDisplayPumaGunner
- *
+ * Public: No
  */
 
 (_this select 0) params ["_display"];

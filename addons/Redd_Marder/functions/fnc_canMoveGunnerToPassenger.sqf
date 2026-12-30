@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if gunner can move to passenger 1 seat.
  *
- *  Description:
- *      Checks if gunner can move to passenger 1 seat.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Player/Caller <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Player/Caller
+ * Return Value:
+ * Gunner can move to passenger 1 seat <BOOL>
  *
- *  Returns:
- *       BOOL - Gunner can move to passenger 1 seat
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canMoveGunnerToPassenger
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canMoveGunnerToPassenger
- *
+ * Public: No
  */
 
 params ["_vehicle", "_player"];

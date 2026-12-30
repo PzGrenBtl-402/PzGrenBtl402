@@ -1,26 +1,25 @@
 #include "script_component.hpp"
-/**
- *  Author: Mishkar, Timi007
+/*
+ * Author: Mishkar, Timi007
+ * Attaches an ACE ladder at the back of a marder on given side and on top.
  *
- *  Description:
- *      Attaches an ACE ladder at the back of a marder on given side and on top.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: AttachTo offset of the ladder relative to the vehicle model <ARRAY>
+ * 2: Direction the ladder should face relative to the vehicle <NUMBER>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: ARRAY - AttachTo offset of the ladder relative to the vehicle model.
- *      2: NUMBER - Direction the ladder should face relative to the vehicle.
+ * Return Value:
+ * Attached ladder <OBJECT>
  *
- *  Returns:
- *      OBJECT - Attached ladder.
+ * Example:
+ * this call PzGrenBtl402_Redd_Marder_fnc_attachLadder
  *
- *  Example:
- *      this call PzGrenBtl402_Redd_Marder_fnc_attachLadder
- *
+ * Public: No
  */
 
 params [["_veh", objNull, [objNull]], ["_ladderOffset", [0, 0, 0], [[]]], ["_ladderDir", 0, [0]]];
 
-if (isNull _veh) exitWith {};
+if (isNull _veh) exitWith {objNull};
 
 private _ladder = "ACE_TacticalLadder" createVehicle [0, 0, 0];
 

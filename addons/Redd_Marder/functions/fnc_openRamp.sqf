@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Opens ramp of the Marder.
  *
- *  Description:
- *      Opens ramp of the Marder.
+ * Arguments:
+ * 0: Vehicle (Marder) <OBJECT>
+ * 1: Open ramp instantly, do not play animation. (default: false) <BOOL>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle (Marder).
- *      1: BOOL - Open ramp instantly, do not play animation. (default: false)
+ * Return Value:
+ * None
  *
- *  Returns:
- *      Nothing.
+ * Example:
+ * [vehicle player] call PzGrenBtl402_Redd_Marder_fnc_openRamp
  *
- *  Example:
- *      [vehicle player] call PzGrenBtl402_Redd_Marder_fnc_openRamp
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]], ["_instantly", false, [false]]];

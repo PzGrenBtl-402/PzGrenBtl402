@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if smoke launcher of the vehicle can be fired.
  *
- *  Description:
- *      Checks if smoke launcher of the vehicle can be fired.
+ * Arguments:
+ * 0: Vehicle with smoke launcher <OBJECT>
+ * 1: Ignore the reload time (Default: false) <BOOL>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle with smoke launcher.
- *      1: BOOL - Ignore the reload time (Default: false).
+ * Return Value:
+ * Vehicle can probably fire its smoke launcher <BOOL>
  *
- *  Returns:
- *       BOOL - Vehicle can probably fire its smoke launcher.
+ * Example:
+ * [vehicle player] call PzGrenBtl402_SmokeLauncher_fnc_canFireSmoke
  *
- *  Example:
- *      [vehicle player] call PzGrenBtl402_SmokeLauncher_fnc_canFireSmoke
- *
+ * Public: No
  */
 
 params [["_vehicle", objNull, [objNull]], ["_ignoreReloadTimes", false, [false]]];

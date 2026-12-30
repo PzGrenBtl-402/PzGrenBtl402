@@ -1,19 +1,18 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Remove the trap from the container. Must be executed on Server.
  *
- *  Description:
- *      Remove the trap from the container. Must be executed on Server.
+ * Arguments:
+ * 0: Container containing the trap <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Container containing the trap.
+ * Return Value:
+ * None
  *
- *  Returns:
- *       Nothing.
+ * Example:
+ * [cursorTarget] call PzGrenBtl402_Antiloot_fnc_removeTrapFromContainer
  *
- *  Example:
- *      [cursorTarget] call PzGrenBtl402_Antiloot_fnc_removeTrapFromContainer
- *
+ * Public: Yes
  */
 
 params [["_container", objNull, [objNull]]];

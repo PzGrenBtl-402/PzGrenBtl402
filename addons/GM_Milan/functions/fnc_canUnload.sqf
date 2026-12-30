@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Lemonberries
+/*
+ * Author: Lemonberries
+ * Checks if player can unload the Milan.
  *
- *  Description:
- *      Checks if player can unload the Milan.
+ * Arguments:
+ * 0: Milan <OBJECT>
+ * 1: Player <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Milan.
- *      1: OBJECT - Player.
+ * Return Value:
+ * Player can unload Milan <BOOL>
  *
- *  Returns:
- *      BOOL - Player can unload Milan.
+ * Example:
+ * [this, player] call PzGrenBtl402_GM_Milan_fnc_canUnload
  *
- *  Example:
- *      [this, player] call PzGrenBtl402_GM_Milan_fnc_canUnload
- *
+ * Public: No
  */
 
 params ["_milan", "_player"];

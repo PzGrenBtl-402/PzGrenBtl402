@@ -1,20 +1,19 @@
 #include "script_component.hpp"
-/**
- *  Author: Timi007
+/*
+ * Author: Timi007
+ * Checks if ramp can be closed.
  *
- *  Description:
- *      Checks if ramp can be closed.
+ * Arguments:
+ * 0: Vehicle <OBJECT>
+ * 1: Unit which should close the ramp <OBJECT>
  *
- *  Parameter(s):
- *      0: OBJECT - Vehicle
- *      1: OBJECT - Unit which should close the ramp
+ * Return Value:
+ * Can close ramp <BOOL>
  *
- *  Returns:
- *       BOOL - Can close ramp
+ * Example:
+ * [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canCloseRamp
  *
- *  Example:
- *      [vehicle player, player] call PzGrenBtl402_Redd_Marder_fnc_canCloseRamp
- *
+ * Public: No
  */
 
 params ["_vehicle", "_unit"];
